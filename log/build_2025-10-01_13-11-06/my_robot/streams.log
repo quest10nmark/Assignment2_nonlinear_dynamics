@@ -1,0 +1,17 @@
+[0.645s] Invoking command in '/root/ros2_ws/build/my_robot': PYTHONPATH=/root/ros2_ws/build/my_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/my_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/ros2_ws/build/my_robot/build --no-deps symlink_data
+[0.921s] running develop
+[1.002s] running egg_info
+[1.002s] writing my_robot.egg-info/PKG-INFO
+[1.003s] writing dependency_links to my_robot.egg-info/dependency_links.txt
+[1.003s] writing entry points to my_robot.egg-info/entry_points.txt
+[1.004s] writing requirements to my_robot.egg-info/requires.txt
+[1.004s] writing top-level names to my_robot.egg-info/top_level.txt
+[1.007s] reading manifest file 'my_robot.egg-info/SOURCES.txt'
+[1.008s] writing manifest file 'my_robot.egg-info/SOURCES.txt'
+[1.010s] running build_ext
+[1.010s] Creating /root/ros2_ws/install/my_robot/lib/python3.10/site-packages/my-robot.egg-link (link to .)
+[1.011s] Installing joint_publisher script to /root/ros2_ws/install/my_robot/lib/my_robot
+[1.012s] 
+[1.013s] Installed /root/ros2_ws/build/my_robot
+[1.013s] running symlink_data
+[1.035s] Invoked command in '/root/ros2_ws/build/my_robot' returned '0': PYTHONPATH=/root/ros2_ws/build/my_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/my_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/ros2_ws/build/my_robot/build --no-deps symlink_data

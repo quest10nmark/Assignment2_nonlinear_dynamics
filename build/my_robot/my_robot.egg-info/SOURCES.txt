@@ -1,0 +1,17 @@
+package.xml
+setup.cfg
+setup.py
+launch/display.launch.py
+launch/gazebo.launch.py
+my_robot/__init__.py
+my_robot/joint_publisher.py
+my_robot/move_robot.py
+my_robot.egg-info/PKG-INFO
+my_robot.egg-info/SOURCES.txt
+my_robot.egg-info/dependency_links.txt
+my_robot.egg-info/entry_points.txt
+my_robot.egg-info/requires.txt
+my_robot.egg-info/top_level.txt
+my_robot.egg-info/zip-safe
+resource/my_robot
+urdf/my_robot.urdf

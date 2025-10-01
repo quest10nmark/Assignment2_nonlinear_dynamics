@@ -1,0 +1,3 @@
+[console_scripts]
+joint_publisher = my_robot.joint_publisher:main
+
